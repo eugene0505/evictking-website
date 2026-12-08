@@ -34,7 +34,7 @@
     const consentStatus = localStorage.getItem('evictking_cookie_consent');
     if (!consentStatus) {
       const bannerHtml = `
-      <div id="cookie-banner" class="fixed bottom-0 sm:bottom-6 sm:left-6 inset-x-0 sm:inset-x-auto z-[100] sm:max-w-sm bg-navy-950/95 backdrop-blur-md border-t sm:border border-gold-500/30 sm:rounded-2xl p-4 sm:p-5 shadow-2xl transform translate-y-full transition-transform duration-500 ease-out">
+      <div id="cookie-banner" class="fixed bottom-24 left-0 right-0 sm:left-auto sm:right-6 z-30 sm:max-w-sm bg-navy-950/95 backdrop-blur-md border-t sm:border border-gold-500/30 sm:rounded-2xl p-4 sm:p-5 shadow-2xl transform translate-y-full transition-transform duration-500 ease-out">
         <div class="flex items-start gap-3">
           <i class="fa-solid fa-cookie-bite text-gold-400 text-xl mt-0.5 shrink-0"></i>
           <div>
